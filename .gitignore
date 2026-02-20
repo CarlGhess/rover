@@ -1,0 +1,19 @@
+# PlatformIO build folder
+.pio/
+
+# VSCode workspace settings
+.vscode/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Compiled object files (just in case)
+*.o
+*.obj
+*.elf
+*.bin
+*.hex
+
+# Log files
+*.log
